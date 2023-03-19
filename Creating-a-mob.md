@@ -45,14 +45,14 @@ This number is a percentage value. 100 meaning it will hit 100% of the time and 
 
 ## Equipment
 
-In order for the mob to have some sort of defense you will need to give it some equipment, though equipment is not required it makes the mob look stylish.\
+In order for the mob to have some sort of defense you will need to give it some equipment, though equipment is not required it makes the mob look stylish.
 
 Equipment values:\
 `helmet`\
 `chestplate`\
 `leggings`\
 `boots`\
-`sword`\
+`sword`
 
 You can add the tag `glow` to give the armor/held item a fancy glow and any leather gear can have the `dye` tag using rgb to give it color.
 
